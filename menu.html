@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Carte &amp; Menu | Bistro Noir</title>
+  <meta name="description" content="Explore Bistro Noir's filterable menu of single-origin pour-overs, smoked signature drinks, and artisanal Parisian patisserie.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="brand" aria-label="Bistro Noir Home">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.6" aria-hidden="true"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><path d="M6 2v3M10 2v3M14 2v3"/></svg>
+        <span class="brand-wordmark">Bistro <span>Noir</span></span>
+      </a>
+      <input type="checkbox" id="nav-toggle" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true"><span></span><span></span><span></span></label>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="menu.html" class="nav-link active" aria-current="page">Menu</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="page-banner" class="page-banner">
+      <div class="container">
+        <span class="eyebrow">Seasonal Roasts &amp; Patisserie</span>
+        <h1>La Carte Bistro Noir</h1>
+        <p>Explore our curated espresso pours, smoked house elixirs, and baked-hourly French pastries.</p>
+      </div>
+    </section>
+
+    <section id="menu-catalog" class="section">
+      <div class="container">
+        <input type="radio" name="menu-cat" id="filter-all" class="filter-radio" checked>
+        <input type="radio" name="menu-cat" id="filter-espresso" class="filter-radio">
+        <input type="radio" name="menu-cat" id="filter-signature" class="filter-radio">
+        <input type="radio" name="menu-cat" id="filter-bakery" class="filter-radio">
+
+        <div class="filter-tabs" role="tablist" aria-label="Menu Categories">
+          <label for="filter-all" class="filter-tab">All</label>
+          <label for="filter-espresso" class="filter-tab">Espresso &amp; Pour-Over</label>
+          <label for="filter-signature" class="filter-tab">Signature Drinks</label>
+          <label for="filter-bakery" class="filter-tab">Artisanal Bakery</label>
+        </div>
+
+        <div class="grid-3 menu-grid">
+          <article class="card menu-card cat-espresso">
+            <div class="card-media"><img src="images/pour-over-coffee.jpeg" alt="Single-Origin Ethiopia V60 pour-over coffee"></div>
+            <div class="card-body">
+              <div class="card-top"><h3>Ethiopia Yirgacheffe V60</h3><span class="price">$7.00</span></div>
+              <p class="card-desc">Hand-poured through brass cones revealing jasmine blossom, white peach, and crisp bergamot clarity.</p>
+              <div class="tags"><span class="tag">Single Origin</span><span class="tag">Vegan</span></div>
+            </div>
+          </article>
+          <article class="card menu-card cat-espresso">
+            <div class="card-media"><img src="images/pour-over-coffee.jpeg" alt="Double Ristretto Noir espresso shot"></div>
+            <div class="card-body">
+              <div class="card-top"><h3>Double Ristretto Noir</h3><span class="price">$5.50</span></div>
+              <p class="card-desc">Dense, syrupy extraction of our dark-roast Colombian and Sumatra blend with bitter cacao finish.</p>
+              <div class="tags"><span class="tag">House Roast</span><span class="tag">Dairy-Free</span></div>
+            </div>
+          </article>
+          <article class="card menu-card cat-espresso">
+            <div class="card-media"><img src="images/coffee-roasting.jpeg" alt="Kyoto Slow-Drip Cold Brew coffee beans"></div>
+            <div class="card-body">
+              <div class="card-top"><h3>Kyoto Slow-Drip Cold Brew</h3><span class="price">$7.50</span></div>
+              <p class="card-desc">Sixteen-hour ice-tower extraction served over a hand-carved crystal sphere with velvet mouthfeel.</p>
+              <div class="tags"><span class="tag">16-Hr Steep</span><span class="tag">Vegan</span></div>
+            </div>
+          </article>
+          <article class="card menu-card cat-signature">
+            <div class="card-media"><img src="images/latte-art-barista.jpeg" alt="Smoked Vanilla Gold Latte"></div>
+            <div class="card-body">
+              <div class="card-top"><h3>Smoked Vanilla Gold Latte</h3><span class="price">$8.50</span></div>
+              <p class="card-desc">Oak-smoked Madagascar vanilla bean syrup layered beneath silky espresso and gold-dusted microfoam.</p>
+              <div class="tags"><span class="tag">House Signature</span><span class="tag">Oat Option</span></div>
+            </div>
+          </article>
+          <article class="card menu-card cat-signature">
+            <div class="card-media"><img src="images/latte-art-barista.jpeg" alt="Cardamom Espresso Tonic non-alcoholic"></div>
+            <div class="card-body">
+              <div class="card-top"><h3>Cardamom Espresso Tonic</h3><span class="price">$9.00</span></div>
+              <p class="card-desc">Zero-proof evening elixir pairing chilled espresso, crushed green cardamom, and botanical quinine.</p>
+              <div class="tags"><span class="tag">Evening Special</span><span class="tag">Vegan</span></div>
+            </div>
+          </article>
+          <article class="card menu-card cat-signature">
+            <div class="card-media"><img src="images/latte-art-barista.jpeg" alt="Salted Caramel Cortado"></div>
+            <div class="card-body">
+              <div class="card-top"><h3>Salted Caramel Cortado</h3><span class="price">$7.50</span></div>
+              <p class="card-desc">Equal parts double ristretto and steamed jersey cream kissed with Guerande sea-salt caramel.</p>
+              <div class="tags"><span class="tag">House Syrup</span><span class="tag">Contains Dairy</span></div>
+            </div>
+          </article>
+          <article class="card menu-card cat-bakery">
+            <div class="card-media"><img src="images/pastry-selection.jpeg" alt="Grand Cru Dark Cacao Tart"></div>
+            <div class="card-body">
+              <div class="card-top"><h3>Grand Cru Dark Cacao Tart</h3><span class="price">$8.00</span></div>
+              <p class="card-desc">Warm 70% dark chocolate ganache nestled inside charcoal cocoa pastry with edible gold leaf.</p>
+              <div class="tags"><span class="tag">70% Cacao</span><span class="tag">Vegetarian</span></div>
+            </div>
+          </article>
+          <article class="card menu-card cat-bakery">
+            <div class="card-media"><img src="images/pastry-selection.jpeg" alt="Laminated Normandy Butter Croissant"></div>
+            <div class="card-body">
+              <div class="card-top"><h3>Normandy Butter Croissant</h3><span class="price">$5.50</span></div>
+              <p class="card-desc">Shatteringly crisp honeycomb layers laminated with cultured Normandy butter, baked every hour.</p>
+              <div class="tags"><span class="tag">Baked Hourly</span><span class="tag">Contains Gluten</span></div>
+            </div>
+          </article>
+          <article class="card menu-card cat-bakery">
+            <div class="card-media"><img src="images/pastry-selection.jpeg" alt="Pistachio Espresso Financier"></div>
+            <div class="card-body">
+              <div class="card-top"><h3>Pistachio Espresso Financier</h3><span class="price">$6.50</span></div>
+              <p class="card-desc">Brown-butter almond and roasted Bronte pistachio sponge finished with a dark espresso glaze.</p>
+              <div class="tags"><span class="tag">Contains Nuts</span><span class="tag">Gluten-Free</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="catering" class="section section-alt">
+      <div class="container grid-2">
+        <div class="story-frame"><img src="images/coffee-roasting.jpeg" alt="Bistro Noir brass coffee roastery scoop and single-origin beans"></div>
+        <div class="story-copy">
+          <span class="eyebrow">Bespoke Hospitality</span>
+          <h2>Private Catering &amp; Tasting Events</h2>
+          <p class="muted">Host intimate evening salons, gallery receptions, or guided single-origin cupping flights tailored by our head roaster and pastry chef.</p>
+          <ul class="info-list">
+            <li class="info-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Guided Cupping Flights:</strong> Curated 4-origin sensory tastings for 6 to 18 guests.</span></li>
+            <li class="info-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><strong>After-Hours Salon Buyouts:</strong> Private candlelit evenings with bespoke patisserie pairings.</span></li>
+            <li class="info-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Mobile Espresso Bar:</strong> Dedicated baristas and brass-trimmed service for corporate galas.</span></li>
+          </ul>
+          <a href="contact.html#reservation-form" class="btn btn-gold">Inquire About Events</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><span class="brand-wordmark">Bistro <span>Noir</span></span><p style="margin-top:0.75rem;">Modern Parisian-inspired dark-luxury café, specialty roastery, and late-night patisserie lounge.</p></div>
+        <div><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="menu.html">Seasonal Menu</a></li><li><a href="about.html">Our Story &amp; Team</a></li><li><a href="contact.html">Contact &amp; Reservations</a></li></ul></div>
+        <div><h4>Opening Hours</h4><p>Mon &ndash; Thu: 7:30 AM &ndash; 10:30 PM</p><p>Fri &ndash; Sat: 8:00 AM &ndash; 12:00 AM</p><p>Sunday: 9:00 AM &ndash; 9:30 PM</p></div>
+        <div><h4>Project Credits</h4><p>ICT Semester Project &mdash; Fall 2026</p><ul><li>Muhammad Saim (26F-0001)</li><li>Sanaullah (26F-0040)</li><li>Haseeb (26F-0043)</li></ul></div>
+      </div>
+      <div class="footer-bottom">&copy; 2026 Bistro Noir Café. All rights reserved.</div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bistro Noir | Parisian Dark-Luxury Café &amp; Roastery</title>
+  <meta name="description" content="Bistro Noir is a Parisian-inspired dark-luxury café serving single-origin espresso, smoked signature pours, and handcrafted patisserie.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="brand" aria-label="Bistro Noir Home">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.6" aria-hidden="true"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><path d="M6 2v3M10 2v3M14 2v3"/></svg>
+        <span class="brand-wordmark">Bistro <span>Noir</span></span>
+      </a>
+      <input type="checkbox" id="nav-toggle" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true"><span></span><span></span><span></span></label>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link active" aria-current="page">Home</a>
+        <a href="menu.html" class="nav-link">Menu</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero">
+      <div class="hero-content">
+        <span class="eyebrow">Est. 2026 &middot; Parisian Coffee House</span>
+        <h1>Where Midnight Espresso Meets Parisian Craft</h1>
+        <p class="hero-tagline">Single-origin micro-lot roasts, smoked botanical infusions, and laminated patisserie served inside an intimate candlelit salon.</p>
+        <div class="btn-group">
+          <a href="menu.html" class="btn btn-gold">Explore Menu</a>
+          <a href="contact.html#reservation-form" class="btn btn-outline">Reserve a Table</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="signature" class="section">
+      <div class="container">
+        <header class="section-head">
+          <span class="eyebrow">Curated Selections</span>
+          <h2>Signature Roasts &amp; Pastries</h2>
+          <p>Roasted in small batches each morning and paired with European-butter viennoiserie crafted in our patisserie kitchen.</p>
+        </header>
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-media"><img src="images/pour-over-coffee.jpeg" alt="Noir Velvet Espresso in a matte black demitasse"></div>
+            <div class="card-body">
+              <div class="card-top"><h3>Noir Velvet Espresso</h3><span class="price">$6.50</span></div>
+              <p class="card-desc">Double ristretto pulled from Ethiopian heirloom beans with dark cacao crema and bergamot aromatics.</p>
+              <div class="tags"><span class="tag">Single Origin</span><span class="tag">Vegan</span></div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-media"><img src="images/latte-art-barista.jpeg" alt="Smoked Vanilla Gold Latte in crystal glass"></div>
+            <div class="card-body">
+              <div class="card-top"><h3>Smoked Vanilla Gold Latte</h3><span class="price">$8.00</span></div>
+              <p class="card-desc">Velvet microfoam infused with Madagascar vanilla bean smoke, amber raw honey, and brushed cacao dust.</p>
+              <div class="tags"><span class="tag">House Signature</span><span class="tag">Oat Option</span></div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-media"><img src="images/pastry-selection.jpeg" alt="Parisian Cacao and Gold Tart beside a butter croissant"></div>
+            <div class="card-body">
+              <div class="card-top"><h3>Parisian Cacao &amp; Gold Tart</h3><span class="price">$7.50</span></div>
+              <p class="card-desc">Silky 70% dark chocolate ganache baked inside a toasted almond pâte sucrée shell finished with gold leaf.</p>
+              <div class="tags"><span class="tag">Patisserie</span><span class="tag">Vegetarian</span></div>
+            </div>
+          </article>
+        </div>
+        <div class="btn-group"><a href="menu.html" class="btn btn-outline">View Complete Menu</a></div>
+      </div>
+    </section>
+
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <header class="section-head">
+          <span class="eyebrow">The Ritual</span>
+          <h2>The Bistro Noir Experience</h2>
+          <p>Every detail—from green-bean provenance to late-evening acoustic vinyl—is designed for unhurried conversation.</p>
+        </header>
+        <div class="grid-3">
+          <article class="feature-card">
+            <div class="icon-badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3c-2.5 4-2.5 14 0 18"/></svg></div>
+            <h3>Artisanal Beans</h3>
+            <p>Direct-trade micro-lots sourced from Colombia, Ethiopia, and Panama, precision-roasted weekly for clarity and depth.</p>
+          </article>
+          <article class="feature-card">
+            <div class="icon-badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg></div>
+            <h3>Late-Night Lounge</h3>
+            <p>Open until midnight on weekends with candlelit marble tables, slow-brewed nightcaps, and warm jazz acoustics.</p>
+          </article>
+          <article class="feature-card">
+            <div class="icon-badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 3l2.6 5.3 5.9.8-4.2 4.1 1 5.8L12 16.3 6.7 19l1-5.8L3.5 9.1l5.9-.8Z"/></svg></div>
+            <h3>Handcrafted Patisserie</h3>
+            <p>Seventy-two-hour laminated croissants, cacao tarts, and seasonal financiers baked in small batches all day.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonial" class="section">
+      <div class="container">
+        <article class="glass-panel testimonial-box">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733; &#9733; &#9733; &#9733; &#9733;</div>
+          <blockquote>&ldquo;An extraordinary sanctuary after dusk. The Smoked Vanilla Gold Latte and warm cacao tart rival the finest salons of Saint-Germain-des-Prés.&rdquo;</blockquote>
+          <p class="quote-author">Claire Moreau &mdash; Le Monde Culinaire</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <span class="brand-wordmark">Bistro <span>Noir</span></span>
+          <p style="margin-top:0.75rem;">Modern Parisian-inspired dark-luxury café, specialty roastery, and late-night patisserie lounge.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Seasonal Menu</a></li>
+            <li><a href="about.html">Our Story &amp; Team</a></li>
+            <li><a href="contact.html">Contact &amp; Reservations</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Opening Hours</h4>
+          <p>Mon &ndash; Thu: 7:30 AM &ndash; 10:30 PM</p>
+          <p>Fri &ndash; Sat: 8:00 AM &ndash; 12:00 AM</p>
+          <p>Sunday: 9:00 AM &ndash; 9:30 PM</p>
+        </div>
+        <div>
+          <h4>Project Credits</h4>
+          <p>ICT Semester Project &mdash; Fall 2026</p>
+          <ul><li>Muhammad Saim (26F-0001)</li><li>Sanaullah (26F-0040)</li><li>Haseeb (26F-0043)</li></ul>
+        </div>
+      </div>
+      <div class="footer-bottom">&copy; 2026 Bistro Noir Café. All rights reserved.</div>
+    </div>
+  </footer>
+</body>
+</html>
