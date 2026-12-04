@@ -38,7 +38,7 @@ The workspace is configured to open Live Server in Microsoft Edge. You can also 
 ├── menu.html
 └── style.css
 ```
-
+#Project Notes
 ## Notes
 
 - The reservation form is a front-end demonstration; it does not send or store reservations.
